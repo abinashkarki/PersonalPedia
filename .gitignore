@@ -1,0 +1,26 @@
+# Private wiki content (use wiki-example/ for demos)
+wiki/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+uv.lock
+
+# Editor
+.obsidian/
+.cursor/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Application artifacts
+tribebills-technical-writeup.md
+agent-transcripts/

@@ -1,0 +1,9 @@
+[project]
+name = "personalpedia-server"
+version = "0.1.0"
+description = "MCP server exposing a structured personal wiki as tools for AI agents"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=3.2.0",
+]
